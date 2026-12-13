@@ -15,7 +15,7 @@ public class Program {
 		x=40;
 		y=50;
 		z=x-y;
-		system.out.println("Substraction:"+z);
+		System.out.println("Substraction:"+z);
 	}
 
 	public static void main(String[] args) {
